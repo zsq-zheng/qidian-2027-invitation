@@ -3,8 +3,8 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#7460bb">
 <meta name="color-scheme" content="light">
-<link rel="preload" as="image" href="assets/opening-f7650331ea.webp">
-<link rel="preload" as="image" href="assets/sky-f89a64e440.webp">
+<meta name="robots" content="noindex">
+<link rel="preload" as="image" media="(max-width:650px), (pointer:coarse) and (max-width:1000px)" href="assets/m-opening-c48f050081.webp">
 <title>破茧成蝶 · 向新而生｜奇点2027年度盛会暨年度表彰大会</title>
 <style>
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
@@ -292,6 +292,25 @@ dialog input{text-align:left}#save{color:white;background:#76558d}#close{positio
 }
 
 
+
+#artStatus{
+ display:grid;gap:7px;justify-items:center;min-width:12em;
+ background:#553a6cf2;pointer-events:auto;color:#fff7e9;
+}
+#quickRead{padding:5px 13px;border-radius:20px;border:1px solid #f7e0fa;color:#fff7e9}
+#quickInfo{max-width:420px;max-height:calc(var(--visible-height,100vh)*.83);overflow:auto;padding:18px}
+#quickInfo article{padding:12px 0;border-bottom:1px solid #d8c3e1}
+#quickInfo article:last-child{border-bottom:none}
+#quickInfo h2{font-size:22px;margin-bottom:7px;text-indent:0;letter-spacing:.05em}
+#quickInfo p,#quickInfo footer{font-size:16px;line-height:1.68;text-align:left;margin:0 0 9px}
+#quickInfo .row{display:block;padding:.32em 0;line-height:1.45;font-size:16px;text-align:left}
+#quickInfo .row time{display:block;font-size:15px;font-weight:700;margin-bottom:3px}
+#quickInfo #quickClose{display:block;margin:0 0 10px auto;padding:.35em .7em;border-radius:22px;border:1px solid #a482ae}
+#quickInfo a{display:inline-block;margin-top:6px;color:#4d3060;text-decoration:underline}
+#quickInfo::backdrop{background:#2e1d44b3}
+
+
+@media (max-width:650px), (pointer:coarse) and (max-width:1000px){#egg{background-image:url(assets/m-opening-c48f050081.webp)} .sky{background-image:url(assets/m-sky-526e0d5705.webp)} .lake{background-image:url(assets/m-lake-f0a676244f.webp)} #letter .lake{background:none}}
 </style></head>
 <body>
 <main id="stage" aria-label="奇点2027年度盛会暨年度表彰大会">
@@ -299,27 +318,27 @@ dialog input{text-align:left}#save{color:white;background:#76558d}#close{positio
 <div id="pulse" class="full"></div>
 <div id="intro">奇点2027年度盛会暨年度表彰大会<div class="rule">✦</div></div>
 <button id="touch">轻触光茧<span class="rule">✦</span><small>2027.01.23</small></button></section>
-<section id="birth" class="sky" aria-hidden="true"><img class="cocoon-shell" id="shellCap" alt="" src="assets/shell-d2bc1ca6f5.webp"><img class="cocoon-shell" id="shellCup" alt=""></section>
+<section id="birth" class="sky" aria-hidden="true"><img class="cocoon-shell" id="shellCap" alt="" data-asset="assets/shell-d2bc1ca6f5.webp" data-compact="assets/m-shell-0550d82d57.webp"><img class="cocoon-shell" id="shellCup" alt=""></section>
 
-<div id="hatchSprite" class="motion-rig hatch-character"><img class="rig-image" aria-hidden="true" alt="" src="assets/hatch-dd86185c2f.webp"><canvas width="941" height="1672" aria-hidden="true"></canvas></div>
+<div id="hatchSprite" class="motion-rig hatch-character"><img class="rig-image" aria-hidden="true" alt="" data-asset="assets/hatch-dd86185c2f.webp" data-compact="assets/m-hatch-6aa5c63572.webp"><canvas width="941" height="1672" aria-hidden="true"></canvas></div>
 <section id="cover" class="sky" aria-label="破茧成蝶，向新而生">
 
 
-<div class="word" id="theme"><img alt="破茧成蝶 向新而生" src="assets/title-0b28ffe22a.webp"><div class="ink"></div></div>
-<div class="title-butterflies" aria-hidden="true"><span class="title-butterfly"><img alt="" data-src="assets/butterfly-cd3ccfe88e.webp"></span><span class="title-butterfly"><img alt="" data-src="assets/butterfly-af80d68eb0.webp"></span><span class="title-butterfly"><img alt="" data-src="assets/butterfly-e8efabf89b.webp"></span></div>
+<div class="word" id="theme"><img alt="破茧成蝶 向新而生" data-asset="assets/title-0b28ffe22a.webp" data-compact="assets/m-title-6552b1b82c.webp"><div class="ink"></div></div>
+<div class="title-butterflies" aria-hidden="true"><span class="title-butterfly"><img alt="" data-asset="assets/butterfly-cd3ccfe88e.webp" data-compact="assets/m-butterfly-027bc9394c.webp" data-deferred=""></span><span class="title-butterfly"><img alt="" data-asset="assets/butterfly-af80d68eb0.webp" data-compact="assets/m-butterfly-e181737165.webp" data-deferred=""></span><span class="title-butterfly"><img alt="" data-asset="assets/butterfly-e8efabf89b.webp" data-compact="assets/m-butterfly-96d977dd5b.webp" data-deferred=""></span></div>
 <div id="caption"><h1>奇点2027年度盛会暨年度表彰大会</h1><div class="rule">✦</div><p>相信｜务本｜精进｜挑战</p></div>
 <button class="next" id="go">诚邀莅临 · 共赴新章</button>
 </section>
 <section id="journey" aria-hidden="true">
-<div class="castle-scene"><div class="castle-photo" id="castle"><img class="castle-image" id="castleTravel" alt="" data-src="assets/castle-3c3a2b518a.webp"><div class="door-glow" id="portal"></div></div></div>
+<div class="castle-scene"><div class="castle-photo" id="castle"><img class="castle-image" id="castleTravel" alt="" data-asset="assets/castle-3c3a2b518a.webp" data-compact="assets/m-castle-d38d483579.webp" data-deferred=""><div class="door-glow" id="portal"></div></div></div>
 </section>
-<div id="flight" hidden><img id="originalCoverArt" class="rig-image" alt="" src="assets/cover-5d832b0be8.webp"><canvas id="coverButterfly" width="1024" height="720" aria-hidden="true"></canvas><div id="flightArt" class="motion-rig rear-character"><img class="rig-image" aria-hidden="true" alt="" data-src="assets/rear-da9afea081.webp"><canvas width="941" height="1671" aria-hidden="true"></canvas></div></div>
+<div id="flight" hidden><img id="originalCoverArt" class="rig-image" alt="" data-asset="assets/cover-5d832b0be8.webp" data-compact="assets/m-cover-8071d927f5.webp"><canvas id="coverButterfly" width="1024" height="720" aria-hidden="true"></canvas><div id="flightArt" class="motion-rig rear-character"><img class="rig-image" aria-hidden="true" alt="" data-asset="assets/rear-da9afea081.webp" data-compact="assets/m-rear-568badc433.webp" data-deferred=""><canvas width="941" height="1671" aria-hidden="true"></canvas></div></div>
 <section id="gift" class="sky" aria-hidden="true">
-<div id="letterMotion" class="motion-rig gift-character"><img class="rig-image" aria-hidden="true" alt="" data-src="assets/offering-235f28879e.webp"><canvas width="941" height="1672" aria-hidden="true"></canvas><button type="button" id="giftCard" hidden><span>邀请函</span><small>轻触打开</small></button></div>
+<div id="letterMotion" class="motion-rig gift-character"><img class="rig-image" aria-hidden="true" alt="" data-asset="assets/offering-235f28879e.webp" data-compact="assets/m-offering-5f8115852c.webp" data-deferred=""><canvas width="941" height="1672" aria-hidden="true"></canvas><button type="button" id="giftCard" hidden><span>邀请函</span><small>轻触打开</small></button></div>
 <div id="letterBridge" aria-hidden="true" hidden><i></i><b></b><span>✦</span></div>
 </section>
 <section id="letter" aria-label="邀请函">
-<div class="lake"></div><img id="portrait" data-src="assets/portrait-3a3ff90dc9.webp" alt="蝴蝶精灵回眸，伸手相邀">
+<div class="lake"></div><img id="portrait" data-asset="assets/portrait-3a3ff90dc9.webp" data-compact="assets/m-portrait-9766c83818.webp" data-deferred="" alt="蝴蝶精灵回眸，伸手相邀">
 <article id="page" class="paper"><h2>邀请函</h2><div class="sub">破茧成蝶，向新而生</div>
 <button id="salute" aria-label="修改受邀人称呼与配乐">尊敬的嘉宾：</button>
 <p>时序更迭，蓄力蜕变。值此辞旧迎新之际，谨向一年来与奇点同心同行、鼎力支持的各位，致以诚挚的感谢与崇高的敬意。新岁已启，愿与各位一同展翅，一年更比一年好。</p>
@@ -327,7 +346,7 @@ dialog input{text-align:left}#save{color:white;background:#76558d}#close{positio
 <footer>广州奇点品牌运营有限公司</footer></article>
 <button class="next" id="flowBtn">上滑 · 解锁盛典流程</button></section>
 <section id="agenda" class="sky" aria-label="盛典流程">
-<div id="walk" aria-hidden="true" hidden><img class="rig-image" id="agendaArt" alt="" data-src="assets/agenda-f0e7caea9d.webp"><canvas id="walkCanvas"></canvas></div>
+<div id="walk" aria-hidden="true" hidden><img class="rig-image" id="agendaArt" alt="" data-asset="assets/agenda-f0e7caea9d.webp" data-compact="assets/m-agenda-62d714ec57.webp" data-deferred=""><canvas id="walkCanvas"></canvas></div>
 <h2 id="smallTheme">盛典流程<small>2027 年 1 月 23 日</small></h2>
 <div id="agendaLead" aria-hidden="true"></div>
 <article class="paper" id="program" hidden><h2>盛典流程</h2><div class="sub">2027.01.23</div>
@@ -351,7 +370,8 @@ dialog input{text-align:left}#save{color:white;background:#76558d}#close{positio
 <button class="ctrl" id="back" aria-label="返回上一幕" hidden><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
 <button class="ctrl" id="replay" aria-label="重播本幕" hidden><svg viewBox="0 0 24 24"><path d="M4 10a8 8 0 1 1 1.8 7M4 4v6h6"/></svg></button>
 <button class="ctrl" id="sound" aria-label="关闭声音"><svg viewBox="0 0 24 24"><path d="M8 18V6l12-3v12M8 9l12-3"/><ellipse cx="5.2" cy="18.5" rx="2.8" ry="2.2" fill="currentColor"/><ellipse cx="17.2" cy="15.5" rx="2.8" ry="2.2" fill="currentColor"/></svg></button>
-<button id="skip" hidden>跳过 ›</button><output id="artStatus" role="status" hidden></output></main>
+<button id="skip" hidden>跳过 ›</button><div id="artStatus" hidden><output id="artMessage" role="status">画面加载中…</output><button id="quickRead" type="button" aria-controls="quickInfo">先看活动信息</button></div></main>
+<dialog id="quickInfo" aria-label="盛典活动信息"><button id="quickClose" type="button">返回动画</button><div id="quickContent"></div></dialog>
 <dialog id="panel"><button id="close" aria-label="关闭">×</button><h2>邀请函设置</h2>
 <label>受邀人称呼<input id="guest" maxlength="12" autocomplete="off" placeholder="留空时显示“嘉宾”"></label>
 <p id="track"></p><label class="pick">更换配乐<input id="file" type="file" accept=".mp3,.m4a,.wav,audio/*" hidden></label>
@@ -371,6 +391,8 @@ const stage=$('stage'), reduced=matchMedia('(prefers-reduced-motion:reduce)').ma
 const individualTranslate=CSS.supports('translate','-50% -50%');
 const stageX=value=>(value*w/100)+'px';
 const stageY=value=>(value*h/100)+'px';
+const compactArt=matchMedia('(max-width:650px), (pointer:coarse) and (max-width:1000px)').matches;
+document.querySelectorAll('img[data-asset]:not([data-deferred])').forEach(paintAsset);
 $('shellCup').src=$('shellCap').src;
 const titleImage=$('theme').firstElementChild;
 imageReady(titleImage).then(()=>{
@@ -1032,13 +1054,12 @@ function imageReady(image){
  });
 }
 const sharedSky=new Image();
-sharedSky.src='assets/sky-f89a64e440.webp';
+sharedSky.src=compactArt?'assets/m-sky-526e0d5705.webp':'assets/sky-f89a64e440.webp';
 let artworkPending=0;
 
 function paintAsset(image){
- if(!image.dataset.src)return;
- image.src=image.dataset.src;
- delete image.dataset.src;
+ const path=compactArt?image.dataset.compact:image.dataset.asset;
+ if(path&&image.getAttribute('src')!==path)image.src=path;
 }
 function chapterAssets(n){
  const castle=$('castleTravel');
@@ -1067,7 +1088,7 @@ function run(n){
  const status=$('artStatus');
  artworkPending=n;
  const current=state;
- status.textContent='画面加载中…';
+ $('artMessage').textContent='画面加载中…';
  status.hidden=false;
  let expires;
  const timeout=new Promise((_,reject)=>{expires=setTimeout(reject,32000)});
@@ -1082,7 +1103,7 @@ function run(n){
   status.hidden=true;
   if(state===current)startScene(n);
  }).catch(()=>{
-  status.textContent='画面暂未加载，请轻触重试';
+  $('artMessage').textContent='画面暂未加载，可继续查看活动信息';
  }).finally(()=>{
   clearTimeout(expires);
   artworkPending=0;
@@ -1106,7 +1127,7 @@ function startScene(n){
 }
 function frame(t){
  requestAnimationFrame(frame);
- if(document.hidden||t-last<15)return;
+ if(document.hidden||t-last<(compactArt?30:15))return;
  wingClock=t/1000;
  last=t;
  if(running){
@@ -1151,7 +1172,7 @@ stage.addEventListener('click',e=>{
 });
 stage.addEventListener('wheel',e=>{if(Math.abs(e.deltaY)>16&&Date.now()-scrollAt>850){scrollAt=Date.now();next(Math.sign(e.deltaY))}},{passive:true});
 document.onkeydown=e=>{
- if(e.repeat||$('panel').open)return;
+ if(e.repeat||$('panel').open||$('quickInfo').open)return;
  if(e.target.closest('button,a')&&[' ','Enter'].includes(e.key))return;
  playMusic();
  if(['ArrowRight','ArrowUp','PageDown',' ','Enter'].includes(e.key)){e.preventDefault();next(1)}
@@ -1222,6 +1243,39 @@ $('download').onclick=async()=>{
   button.disabled=false;
  }
 };
+
+
+
+$('quickRead').onclick=event=>{
+ event.stopPropagation();
+ const dialog=$('quickInfo'),content=$('quickContent');
+ if(!content.firstChild){
+  const letter=$('page');
+  const blocks=[
+   {heading:letter.querySelector('h2').textContent, nodes:[...letter.querySelectorAll('p, footer')]},
+   {heading:$('smallTheme').childNodes[0].textContent, nodes:[...$('schedule').children]},
+   {heading:$('place').querySelector('h2').textContent, nodes:[...$('place').querySelectorAll('#date,#hotel,#address,#map')]},
+  ];
+  for(const {heading,nodes} of blocks){
+   const article=document.createElement('article');
+   const title=document.createElement('h2');
+   title.textContent=heading;
+   article.append(title);
+   for(const node of nodes){
+    const copy=node.cloneNode(true);
+    copy.removeAttribute('id');
+    copy.querySelectorAll('[id]').forEach(child=>child.removeAttribute('id'));
+    // The map remains a link rather than falling back to an inert button.
+    if(copy.matches('a'))copy.querySelectorAll('svg').forEach(svg=>svg.remove());
+    if(copy.matches('div:not(.row)'))copy.style.marginBottom='8px';
+    article.append(copy);
+   }
+   content.append(article);
+  }
+ }
+ dialog.showModal();
+};
+$('quickClose').onclick=()=>$('quickInfo').close();
 
 
 finish(0);blocked=0;requestAnimationFrame(frame);
